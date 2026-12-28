@@ -1,0 +1,22 @@
+name: Verify PR
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'allows.txt'
+      - 'blocks.txt'
+      - 'hack/**'
+      - '.github/workflows/verify-pr.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify allows.txt and blocks.txt
+        run: ./hack/verify-list.sh
