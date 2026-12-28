@@ -6,6 +6,7 @@ api.github.com/repos/kubesphere/kubekey/** # Apache-2.0 | https://github.com/kub
 api.github.com/repos/rfmoz/grafana-dashboards/** # Apache-2.0 | https://github.com/rfmoz/grafana-dashboards/blob/HEAD/LICENSE
 apt.bell-sw.com/** # GPL-2.0 WITH Classpath-exception-2.0 | https://docs.bell-sw.com/liberica-jdk/10/legal/eula
 archive.ubuntu.com/ubuntu/** # Ubuntu IP Policy | https://canonical.com/legal/intellectual-property-policy
+blob.istio.io/istio-release/charts/** # Apache-2.0 | https://github.com/istio/istio/blob/HEAD/LICENSE
 cdn.sheetjs.com/xlsx-*/** # Apache-2.0 | https://docs.sheetjs.com/docs/miscellany/license
 cef-builds.spotifycdn.com/** # BSD-3-Clause | https://raw.githubusercontent.com/chromiumembedded/cef/master/LICENSE.txt
 codeload.github.com/actions/cache/** # MIT | https://github.com/actions/cache/blob/HEAD/LICENSE
@@ -341,12 +342,12 @@ github.com/youki-dev/youki/** # Apache-2.0 | https://github.com/youki-dev/youki/
 github.com/yushua0808-cpu/dragon-codex-boot/** # MIT | https://github.com/yushua0808-cpu/dragon-codex-boot/blob/HEAD/LICENSE
 helm.cilium.io/** # Apache-2.0 | https://raw.githubusercontent.com/cilium/cilium/main/LICENSE
 helm.goharbor.io/** # Apache-2.0 | https://raw.githubusercontent.com/goharbor/harbor-helm/main/LICENSE
+istio-release.storage.googleapis.com/charts/** # Apache-2.0 | https://github.com/istio/istio/blob/HEAD/LICENSE
 kind.sigs.k8s.io/dl/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/kind/main/LICENSE
 kubeovn.github.io/kube-ovn/** # Apache-2.0 | https://raw.githubusercontent.com/kubeovn/kube-ovn/master/LICENSE
 kubernetes-retired.github.io/dashboard/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-retired/dashboard/master/LICENSE
 kubernetes-sigs.github.io/nfs-subdir-external-provisioner/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/nfs-subdir-external-provisioner/master/LICENSE
 kubernetes.github.io/ingress-nginx/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/ingress-nginx/main/LICENSE
-mirrors.tuna.tsinghua.edu.cn/github-release/kubernetes/minikube/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/minikube/master/LICENSE
 nodejs.org/dist/** # MIT | https://raw.githubusercontent.com/nodejs/node/main/LICENSE
 nvidia.github.io/libnvidia-container/** # Apache-2.0 | https://raw.githubusercontent.com/NVIDIA/libnvidia-container/main/LICENSE
 osv-vulnerabilities.storage.googleapis.com/** # CC0-1.0 / MIT / CC-BY-4.0 / CC-BY-SA-4.0 / CC-BY-NC-ND-4.0 | https://google.github.io/osv.dev/data/
