@@ -307,6 +307,7 @@ github.com/sigstore/cosign/** # Apache-2.0 | https://github.com/sigstore/cosign/
 github.com/simplexai-labs/PolyStrata/** # MIT | https://github.com/simplexai-labs/PolyStrata/blob/HEAD/LICENSE
 github.com/snow930/SnowMod-X99BIOS/** # MIT | https://github.com/snow930/SnowMod-X99BIOS/blob/HEAD/LICENSE
 github.com/songloft-org/songloft/** # Apache-2.0 | https://github.com/songloft-org/songloft/blob/HEAD/LICENSE
+github.com/spidernet-io/deployCilium/** # 仓库没有 LICENSE，按维护者决定放行（内含的 Cilium、Hubble、Tetragon 为 Apache-2.0） | https://github.com/spidernet-io/deployCilium ; https://github.com/cilium/cilium/blob/HEAD/LICENSE
 github.com/spotbugs/sonar-findbugs/** # LGPL-3.0 | https://raw.githubusercontent.com/spotbugs/sonar-findbugs/master/pom.xml
 github.com/sqlc-dev/sqlc/** # MIT | https://github.com/sqlc-dev/sqlc/blob/HEAD/LICENSE
 github.com/storytold/cadcraft/** # Apache-2.0 | https://github.com/storytold/cadcraft/blob/HEAD/LICENSE-MIT
