@@ -21,7 +21,11 @@ dl-cdn.alpinelinux.org/alpine/*/main/** # 各包开源许可（在 aports 的 AP
 dl-cdn.alpinelinux.org/alpine/*/releases/** # 各包开源许可（在 aports 的 APKBUILD 中逐包声明） | https://github.com/alpinelinux/aports
 dl-cdn.alpinelinux.org/alpine/*/testing/** # 各包开源许可（在 aports 的 APKBUILD 中逐包声明） | https://github.com/alpinelinux/aports
 dl.google.com/go/** # BSD-3-Clause | https://github.com/golang/go/blob/HEAD/LICENSE
-dl.k8s.io/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/master/LICENSE
+dl.k8s.io/apt/doc/apt-key.gpg # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+dl.k8s.io/ci/** # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+dl.k8s.io/easy-rsa/** # GPL-2.0 | https://github.com/OpenVPN/easy-rsa/blob/HEAD/COPYING.md
+dl.k8s.io/release/** # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+dl.k8s.io/v*/** # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
 dl.min.io/client/mc/** # AGPL-3.0 | https://github.com/minio/mc/blob/HEAD/LICENSE
 dl.motrix.app/releases/** # MIT（有条件：2.x 的 macOS 安装包含 Apple 专有字体，应排除） | https://github.com/agalwood/Motrix/blob/HEAD/LICENSE ; https://github.com/agalwood/Motrix/blob/HEAD/THIRD_PARTY_NOTICES.md
 docs.projectcalico.org/** # Apache-2.0 | https://raw.githubusercontent.com/projectcalico/calico/master/LICENSE.md
@@ -83,7 +87,7 @@ extensions.duckdb.org/**/ui.duckdb_extension* # MIT | https://github.com/duckdb/
 extensions.duckdb.org/**/unity_catalog.duckdb_extension* # MIT | https://github.com/duckdb/unity_catalog/blob/HEAD/LICENSE
 extensions.duckdb.org/**/vortex.duckdb_extension* # MIT | https://github.com/vortex-data/duckdb-vortex/blob/HEAD/LICENSE
 extensions.duckdb.org/**/vss.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-vss/blob/HEAD/LICENSE
-fedorapeople.org/groups/virt/virtio-win/** # BSD-3-Clause | https://raw.githubusercontent.com/virtio-win/kvm-guest-drivers-windows/master/LICENSE
+fedorapeople.org/groups/virt/virtio-win/** # BSD-3-Clause / Apache-2.0 / GPL-2.0 | https://github.com/virtio-win/virtio-win-pkg-scripts/blob/HEAD/virtio-win.spec
 files.pythonhosted.org/packages/**/awscrt-* # Apache-2.0 | https://github.com/awslabs/aws-crt-python/blob/HEAD/LICENSE
 files.pythonhosted.org/packages/**/cupy_cuda* # MIT | https://raw.githubusercontent.com/cupy/cupy/main/LICENSE
 get.helm.sh/** # Apache-2.0 | https://raw.githubusercontent.com/helm/helm/main/LICENSE
@@ -411,7 +415,7 @@ github.com/yannh/kubeconform/** # Apache-2.0 | https://github.com/yannh/kubeconf
 github.com/yetone/magpie-releases/** # MIT（仓库没有许可证，按同一所有者的其他仓库处理） | https://github.com/yetone/magpie/blob/HEAD/LICENSE
 github.com/youki-dev/youki/** # Apache-2.0 | https://github.com/youki-dev/youki/blob/HEAD/LICENSE
 github.com/yushua0808-cpu/dragon-codex-boot/** # MIT（有条件：随附视频不适用 MIT，须原样分发并保留说明） | https://github.com/yushua0808-cpu/dragon-codex-boot/blob/HEAD/LICENSE ; https://github.com/yushua0808-cpu/dragon-codex-boot/blob/HEAD/media/MEDIA_NOTICE.md
-helm.cilium.io/** # Apache-2.0 | https://raw.githubusercontent.com/cilium/cilium/main/LICENSE
+helm.cilium.io/** # Apache-2.0 | https://github.com/cilium/cilium/blob/HEAD/LICENSE ; https://github.com/cilium/tetragon/blob/HEAD/LICENSE
 helm.goharbor.io/** # Apache-2.0 | https://raw.githubusercontent.com/goharbor/harbor-helm/main/LICENSE
 istio-release.storage.googleapis.com/charts/** # Apache-2.0 | https://github.com/istio/istio/blob/HEAD/LICENSE
 kind.sigs.k8s.io/dl/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/kind/main/LICENSE
@@ -420,14 +424,14 @@ kubernetes-retired.github.io/dashboard/** # Apache-2.0 | https://raw.githubuserc
 kubernetes-sigs.github.io/nfs-subdir-external-provisioner/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/nfs-subdir-external-provisioner/master/LICENSE
 kubernetes.github.io/ingress-nginx/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/ingress-nginx/main/LICENSE
 nodejs.org/dist/** # MIT | https://raw.githubusercontent.com/nodejs/node/main/LICENSE
-nvidia.github.io/libnvidia-container/** # Apache-2.0 | https://raw.githubusercontent.com/NVIDIA/libnvidia-container/main/LICENSE
+nvidia.github.io/libnvidia-container/** # Apache-2.0 | https://github.com/NVIDIA/libnvidia-container/blob/HEAD/LICENSE ; https://github.com/NVIDIA/nvidia-container-toolkit/blob/HEAD/LICENSE ; https://github.com/NVIDIA/nvidia-container-runtime/blob/HEAD/LICENSE ; https://github.com/NVIDIA/nvidia-docker/blob/HEAD/LICENSE
 osv-vulnerabilities.storage.googleapis.com/** # CC0-1.0 / MIT / Apache-2.0 / BSD / CC-BY-4.0 / CC-BY-SA-4.0 / CC-BY-NC-ND-4.0（有条件：Chainguard、Wolfi 仅限非商业原样分发；Mageia、Root、TuxCare、UVI、VSCode、WordPress 等目录的数据来源未列出许可） | https://google.github.io/osv.dev/data/
 pypi.org/simple/** # 仅索引页，不含软件包 | https://docs.pypi.org/api/
 raw.githubusercontent.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK/** # AMD 自定义许可 / MIT | https://raw.githubusercontent.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK/main/docs/license.md
 raw.githubusercontent.com/Homebrew/homebrew-core/** # BSD-2-Clause | https://github.com/Homebrew/homebrew-core/blob/HEAD/LICENSE.txt
 raw.githubusercontent.com/Schniz/fnm/** # GPL-3.0 | https://github.com/Schniz/fnm/blob/HEAD/LICENSE
 raw.githubusercontent.com/argoproj/argo-cd/** # Apache-2.0 | https://github.com/argoproj/argo-cd/blob/HEAD/LICENSE
-raw.githubusercontent.com/cilium/charts/** # Apache-2.0 | https://raw.githubusercontent.com/cilium/cilium/main/LICENSE
+raw.githubusercontent.com/cilium/charts/** # Apache-2.0 | https://github.com/cilium/cilium/blob/HEAD/LICENSE ; https://github.com/cilium/tetragon/blob/HEAD/LICENSE
 raw.githubusercontent.com/compose-spec/compose-go/** # Apache-2.0 | https://github.com/compose-spec/compose-go/blob/HEAD/LICENSE
 raw.githubusercontent.com/containerd/containerd/** # Apache-2.0 | https://github.com/containerd/containerd/blob/HEAD/LICENSE
 raw.githubusercontent.com/docker-library/docker/** # Apache-2.0 | https://github.com/docker-library/docker/blob/HEAD/LICENSE
@@ -459,9 +463,23 @@ raw.githubusercontent.com/wzshiming/daocloud-mirror-speed-up/** # 版权方授�
 raw.githubusercontent.com/xuxueli/xxl-job/** # GPL-3.0 | https://github.com/xuxueli/xxl-job/blob/HEAD/LICENSE
 raw.githubusercontent.com/yyuu/pyenv-installer/** # MIT | https://github.com/pyenv/pyenv-installer/blob/HEAD/LICENSE
 security.ubuntu.com/ubuntu/** # Ubuntu IP Policy（有条件：restricted、multiverse 含闭源包，只能随发行版原样再分发） | https://canonical.com/legal/intellectual-property-policy ; https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/package-archive/
-storage.googleapis.com/cri-o/** # Apache-2.0 | https://github.com/cri-o/cri-o/blob/HEAD/LICENSE
-storage.googleapis.com/gvisor/** # Apache-2.0 | https://raw.githubusercontent.com/google/gvisor/master/LICENSE
-storage.googleapis.com/kubernetes-release/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/kubernetes/master/LICENSE
-storage.googleapis.com/minikube/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/minikube/master/LICENSE
+storage.googleapis.com/cri-o/artifacts/** # Apache-2.0 / GPL-2.0（发布包内含 crun） | https://github.com/cri-o/cri-o/blob/HEAD/LICENSE ; https://github.com/containers/crun/blob/HEAD/COPYING
+storage.googleapis.com/cri-o/conmon-rs/** # Apache-2.0 | https://github.com/containers/conmon-rs/blob/HEAD/LICENSE
+storage.googleapis.com/cri-o/latest-* # Apache-2.0 | https://github.com/cri-o/cri-o/blob/HEAD/LICENSE
+storage.googleapis.com/gvisor/releases/** # Apache-2.0 | https://github.com/google/gvisor/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/crictl/** # Apache-2.0 | https://github.com/kubernetes-sigs/cri-tools/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/docker/docker-* # Apache-2.0 | https://github.com/moby/moby/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/easy-rsa/** # GPL-2.0 | https://github.com/OpenVPN/easy-rsa/blob/HEAD/COPYING.md
+storage.googleapis.com/kubernetes-release/etcd/etcd-* # Apache-2.0 | https://github.com/etcd-io/etcd/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/flannel/** # Apache-2.0 | https://github.com/flannel-io/flannel/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/network-plugins/** # Apache-2.0 | https://github.com/containernetworking/plugins/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/node-problem-detector/** # Apache-2.0 | https://github.com/kubernetes/node-problem-detector/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/release/** # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/rkt/** # Apache-2.0 | https://github.com/rkt/rkt/blob/HEAD/LICENSE
+storage.googleapis.com/minikube/*.json # Apache-2.0 | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE
+storage.googleapis.com/minikube/drivers/** # Apache-2.0 | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE
+storage.googleapis.com/minikube/iso/** # Apache-2.0 / GPL-2.0（镜像由 Buildroot 构建，内含 Linux 内核） | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE ; https://github.com/torvalds/linux/blob/HEAD/COPYING
+storage.googleapis.com/minikube/latest/** # Apache-2.0 | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE
+storage.googleapis.com/minikube/releases/** # Apache-2.0 | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE
 www.cygwin.com/** # GPL-3.0 / LGPL-3.0（各软件包按各自的开源许可） | https://github.com/cygwin/cygwin/blob/HEAD/winsup/COPYING ; https://cygwin.com/licensing.html
 www.python.org/ftp/python/** # PSF-2.0 | https://github.com/python/cpython/blob/HEAD/LICENSE
