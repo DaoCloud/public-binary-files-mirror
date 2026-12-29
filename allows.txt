@@ -1,0 +1,485 @@
+api.github.com/repos/Vigilans/cri-dockerd/** # Apache-2.0 | https://github.com/Vigilans/cri-dockerd/blob/HEAD/LICENSE
+api.github.com/repos/dtapps/kai/** # MIT | https://github.com/dtapps/kai/blob/HEAD/LICENSE
+api.github.com/repos/google/cadvisor/** # Apache-2.0 | https://raw.githubusercontent.com/google/cadvisor/master/LICENSE
+api.github.com/repos/kubernetes-sigs/kind/** # Apache-2.0 | https://github.com/kubernetes-sigs/kind/blob/HEAD/LICENSE
+api.github.com/repos/kubesphere/kubekey/** # Apache-2.0 | https://github.com/kubesphere/kubekey/blob/HEAD/LICENSE
+api.github.com/repos/rfmoz/grafana-dashboards/** # Apache-2.0 | https://github.com/rfmoz/grafana-dashboards/blob/HEAD/LICENSE
+apt.bell-sw.com/** # GPL-2.0 WITH Classpath-exception-2.0 | https://github.com/bell-sw/Liberica/blob/HEAD/LICENSE
+archive.ubuntu.com/ubuntu/** # Ubuntu IP Policy（有条件：restricted、multiverse 含闭源包，只能随发行版原样再分发） | https://canonical.com/legal/intellectual-property-policy ; https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/package-archive/
+blob.istio.io/istio-release/charts/** # Apache-2.0 | https://github.com/istio/istio/blob/HEAD/LICENSE
+cdn.sheetjs.com/xlsx-*/** # Apache-2.0 | https://github.com/SheetJS/sheetjs/blob/HEAD/LICENSE
+cef-builds.spotifycdn.com/** # BSD-3-Clause | https://raw.githubusercontent.com/chromiumembedded/cef/master/LICENSE.txt
+codeload.github.com/actions/cache/** # MIT | https://github.com/actions/cache/blob/HEAD/LICENSE
+codeload.github.com/aliyun/alibabacloud-autowonder/** # MIT | https://github.com/aliyun/alibabacloud-autowonder/blob/HEAD/LICENSE
+codeload.github.com/zhuker/lamejs/** # LGPL-3.0 | https://github.com/zhuker/lamejs/blob/HEAD/LICENSE ; https://github.com/zhuker/lamejs/blob/HEAD/package.json
+commondatastorage.googleapis.com/chromium-browser-clang/** # Apache-2.0 WITH LLVM-exception | https://raw.githubusercontent.com/llvm/llvm-project/main/llvm/LICENSE.TXT
+community-extensions.duckdb.org/** # MIT / Apache-2.0 / BUSL-1.1 / GPL / AGPL-3.0 / BSD-3-Clause / ISC / CC-BY-SA-4.0（各扩展在 description.yml 中声明） | https://github.com/duckdb/community-extensions/tree/HEAD/extensions
+coredns.github.io/helm/** # Apache-2.0 | https://raw.githubusercontent.com/coredns/helm/master/LICENSE
+cygwin.com/** # GPL-3.0 / LGPL-3.0（各软件包按各自的开源许可） | https://github.com/cygwin/cygwin/blob/HEAD/winsup/COPYING ; https://cygwin.com/licensing.html
+dl-cdn.alpinelinux.org/alpine/*/community/** # 各包开源许可（在 aports 的 APKBUILD 中逐包声明） | https://github.com/alpinelinux/aports
+dl-cdn.alpinelinux.org/alpine/*/main/** # 各包开源许可（在 aports 的 APKBUILD 中逐包声明） | https://github.com/alpinelinux/aports
+dl-cdn.alpinelinux.org/alpine/*/releases/** # 各包开源许可（在 aports 的 APKBUILD 中逐包声明） | https://github.com/alpinelinux/aports
+dl-cdn.alpinelinux.org/alpine/*/testing/** # 各包开源许可（在 aports 的 APKBUILD 中逐包声明） | https://github.com/alpinelinux/aports
+dl.google.com/go/** # BSD-3-Clause | https://github.com/golang/go/blob/HEAD/LICENSE
+dl.k8s.io/apt/doc/apt-key.gpg # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+dl.k8s.io/ci/** # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+dl.k8s.io/easy-rsa/** # GPL-2.0 | https://github.com/OpenVPN/easy-rsa/blob/HEAD/COPYING.md
+dl.k8s.io/release/** # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+dl.k8s.io/v*/** # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+dl.min.io/client/mc/** # AGPL-3.0 | https://github.com/minio/mc/blob/HEAD/LICENSE
+dl.motrix.app/releases/** # MIT（有条件：2.x 的 macOS 安装包含 Apple 专有字体，应排除） | https://github.com/agalwood/Motrix/blob/HEAD/LICENSE ; https://github.com/agalwood/Motrix/blob/HEAD/THIRD_PARTY_NOTICES.md
+docs.projectcalico.org/** # Apache-2.0 | https://raw.githubusercontent.com/projectcalico/calico/master/LICENSE.md
+download.docker.com/linux/*/*/*/*/Packages/cagent* # Apache-2.0 | https://github.com/docker/cagent/blob/HEAD/LICENSE
+download.docker.com/linux/*/*/*/*/Packages/containerd.io* # Apache-2.0 | https://github.com/containerd/containerd/blob/HEAD/LICENSE
+download.docker.com/linux/*/*/*/*/Packages/docker-buildx-plugin* # Apache-2.0 | https://github.com/docker/buildx/blob/HEAD/LICENSE
+download.docker.com/linux/*/*/*/*/Packages/docker-ce* # Apache-2.0 | https://github.com/moby/moby/blob/HEAD/LICENSE
+download.docker.com/linux/*/*/*/*/Packages/docker-compose-plugin* # Apache-2.0 | https://github.com/docker/compose/blob/HEAD/LICENSE
+download.docker.com/linux/*/*/*/*/Packages/docker-model-plugin* # Apache-2.0 | https://github.com/docker/model-runner/blob/HEAD/LICENSE
+download.docker.com/linux/*/*/*/*/Packages/docker-scan-plugin* # Apache-2.0 | https://github.com/docker/scan-cli-plugin/blob/HEAD/LICENSE
+download.docker.com/linux/*/*/*/*/repodata/** # 仓库索引和签名，不含软件包 | https://docs.docker.com/engine/install/
+download.docker.com/linux/*/dists/*/*/Contents-* # 仓库索引和签名，不含软件包 | https://docs.docker.com/engine/install/
+download.docker.com/linux/*/dists/*/*/binary-*/** # 仓库索引和签名，不含软件包 | https://docs.docker.com/engine/install/
+download.docker.com/linux/*/dists/*/InRelease # 仓库索引和签名，不含软件包 | https://docs.docker.com/engine/install/
+download.docker.com/linux/*/dists/*/Release* # 仓库索引和签名，不含软件包 | https://docs.docker.com/engine/install/
+download.docker.com/linux/*/dists/*/pool/*/*/cagent* # Apache-2.0 | https://github.com/docker/cagent/blob/HEAD/LICENSE
+download.docker.com/linux/*/dists/*/pool/*/*/containerd.io* # Apache-2.0 | https://github.com/containerd/containerd/blob/HEAD/LICENSE
+download.docker.com/linux/*/dists/*/pool/*/*/docker-buildx-plugin* # Apache-2.0 | https://github.com/docker/buildx/blob/HEAD/LICENSE
+download.docker.com/linux/*/dists/*/pool/*/*/docker-ce* # Apache-2.0 | https://github.com/moby/moby/blob/HEAD/LICENSE
+download.docker.com/linux/*/dists/*/pool/*/*/docker-compose-plugin* # Apache-2.0 | https://github.com/docker/compose/blob/HEAD/LICENSE
+download.docker.com/linux/*/dists/*/pool/*/*/docker-model-plugin* # Apache-2.0 | https://github.com/docker/model-runner/blob/HEAD/LICENSE
+download.docker.com/linux/*/dists/*/pool/*/*/docker-scan-plugin* # Apache-2.0 | https://github.com/docker/scan-cli-plugin/blob/HEAD/LICENSE
+download.docker.com/linux/*/docker-ce*.repo # 仓库索引和签名，不含软件包 | https://docs.docker.com/engine/install/
+download.docker.com/linux/*/gpg # 仓库索引和签名，不含软件包 | https://docs.docker.com/engine/install/
+download.docker.com/linux/sles/*/*/*/Packages/policycoreutils* # GPL-2.0 | https://github.com/SELinuxProject/selinux/blob/HEAD/policycoreutils/LICENSE
+download.docker.com/linux/static/*/*/docker-* # Apache-2.0 | https://github.com/moby/moby/blob/HEAD/LICENSE
+downloadarchive.documentfoundation.org/libreoffice/** # MPL-2.0 | https://github.com/LibreOffice/core/blob/HEAD/COPYING.MPL
+extensions.duckdb.org/**/autocomplete.duckdb_extension* # MIT | https://github.com/duckdb/duckdb/blob/HEAD/LICENSE
+extensions.duckdb.org/**/avro.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-avro/blob/HEAD/LICENSE
+extensions.duckdb.org/**/aws.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-aws/blob/HEAD/LICENSE
+extensions.duckdb.org/**/azure.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-azure/blob/HEAD/LICENSE
+extensions.duckdb.org/**/delta.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-delta/blob/HEAD/LICENSE
+extensions.duckdb.org/**/ducklake.duckdb_extension* # MIT | https://github.com/duckdb/ducklake/blob/HEAD/LICENSE
+extensions.duckdb.org/**/encodings.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-encodings/blob/HEAD/LICENSE
+extensions.duckdb.org/**/excel.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-excel/blob/HEAD/LICENSE
+extensions.duckdb.org/**/fts.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-fts/blob/HEAD/LICENSE
+extensions.duckdb.org/**/glue.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-aws-glue/blob/HEAD/LICENSE
+extensions.duckdb.org/**/httpfs.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-httpfs/blob/HEAD/LICENSE
+extensions.duckdb.org/**/iceberg.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-iceberg/blob/HEAD/LICENSE
+extensions.duckdb.org/**/icu.duckdb_extension* # MIT | https://github.com/duckdb/duckdb/blob/HEAD/LICENSE
+extensions.duckdb.org/**/inet.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-inet/blob/HEAD/LICENSE
+extensions.duckdb.org/**/jemalloc.duckdb_extension* # MIT | https://github.com/duckdb/duckdb/blob/HEAD/LICENSE
+extensions.duckdb.org/**/json.duckdb_extension* # MIT | https://github.com/duckdb/duckdb/blob/HEAD/LICENSE
+extensions.duckdb.org/**/lance.duckdb_extension* # Apache-2.0 | https://github.com/lance-format/lance-duckdb/blob/HEAD/LICENSE
+extensions.duckdb.org/**/legacy_parser.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-legacy-parser/blob/HEAD/LICENSE
+extensions.duckdb.org/**/mysql_scanner.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-mysql/blob/HEAD/LICENSE
+extensions.duckdb.org/**/odbc_scanner.duckdb_extension* # MIT | https://github.com/duckdb/odbc-scanner/blob/HEAD/LICENSE
+extensions.duckdb.org/**/parquet.duckdb_extension* # MIT | https://github.com/duckdb/duckdb/blob/HEAD/LICENSE
+extensions.duckdb.org/**/postgres_scanner.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-postgres/blob/HEAD/LICENSE
+extensions.duckdb.org/**/quack.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-quack/blob/HEAD/LICENSE
+extensions.duckdb.org/**/sirius.duckdb_extension* # Apache-2.0 | https://github.com/sirius-db/sirius/blob/HEAD/LICENSE
+extensions.duckdb.org/**/spatial.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-spatial/blob/HEAD/LICENSE
+extensions.duckdb.org/**/sqlite_scanner.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-sqlite/blob/HEAD/LICENSE
+extensions.duckdb.org/**/sqlsmith.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-sqlsmith/blob/HEAD/LICENSE
+extensions.duckdb.org/**/tpcds.duckdb_extension* # MIT | https://github.com/duckdb/duckdb/blob/HEAD/LICENSE
+extensions.duckdb.org/**/tpch.duckdb_extension* # MIT | https://github.com/duckdb/duckdb/blob/HEAD/LICENSE
+extensions.duckdb.org/**/uc_catalog.duckdb_extension* # MIT | https://github.com/duckdb/unity_catalog/blob/HEAD/LICENSE
+extensions.duckdb.org/**/ui.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-ui/blob/HEAD/LICENSE
+extensions.duckdb.org/**/unity_catalog.duckdb_extension* # MIT | https://github.com/duckdb/unity_catalog/blob/HEAD/LICENSE
+extensions.duckdb.org/**/vortex.duckdb_extension* # MIT | https://github.com/vortex-data/duckdb-vortex/blob/HEAD/LICENSE
+extensions.duckdb.org/**/vss.duckdb_extension* # MIT | https://github.com/duckdb/duckdb-vss/blob/HEAD/LICENSE
+fedorapeople.org/groups/virt/virtio-win/** # BSD-3-Clause / Apache-2.0 / GPL-2.0 | https://github.com/virtio-win/virtio-win-pkg-scripts/blob/HEAD/virtio-win.spec
+files.pythonhosted.org/packages/**/awscrt-* # Apache-2.0 | https://github.com/awslabs/aws-crt-python/blob/HEAD/LICENSE
+files.pythonhosted.org/packages/**/cupy_cuda* # MIT | https://raw.githubusercontent.com/cupy/cupy/main/LICENSE
+get.helm.sh/** # Apache-2.0 | https://raw.githubusercontent.com/helm/helm/main/LICENSE
+gist.github.com/wzshiming/188e54d0b879724d387227d735a84470/** # 版权方授权 | https://gist.github.com/wzshiming/188e54d0b879724d387227d735a84470
+github.com/1948067484/zwrt-uboot-oneclick/** # MIT | https://github.com/1948067484/zwrt-uboot-oneclick/blob/HEAD/LICENSE
+github.com/1CatAI/1CatRT/** # MITNC-1.0 | https://raw.githubusercontent.com/1CatAI/1catrt/main/LICENSE
+github.com/4sval/FModel/** # GPL-3.0 | https://github.com/4sval/FModel/blob/HEAD/LICENSE
+github.com/7788dev/PandaTv/** # MIT | https://github.com/7788dev/PandaTv/blob/HEAD/LICENSE
+github.com/Aether72cor/iDroid-Ultra/** # GPL-3.0-or-later | https://github.com/Aether72cor/iDroid-Ultra/blob/HEAD/README.md
+github.com/ArtifexSoftware/ghostpdl-downloads/** # AGPL-3.0-or-later | https://raw.githubusercontent.com/ArtifexSoftware/ghostpdl/master/LICENSE
+github.com/BerriAI/agentchat/** # MIT | https://github.com/BerriAI/agentchat/blob/HEAD/LICENSE
+github.com/BerriAI/liteadmin-mcp/** # MIT | https://github.com/BerriAI/liteadmin-mcp/blob/HEAD/LICENSE
+github.com/BerriAI/litellm-admin-mcp/** # MIT | https://github.com/BerriAI/litellm-admin-mcp/blob/HEAD/LICENSE
+github.com/Bitpainter75/FerrumPix/** # GPL-3.0 | https://github.com/Bitpainter75/FerrumPix/blob/HEAD/LICENSE
+github.com/BnanZ0/ok-nte/** # GPL-3.0 | https://github.com/BnanZ0/ok-nte/blob/HEAD/LICENSE
+github.com/BurntSushi/ripgrep/** # Unlicense / MIT | https://github.com/BurntSushi/ripgrep/blob/HEAD/UNLICENSE ; https://github.com/BurntSushi/ripgrep/blob/HEAD/LICENSE-MIT
+github.com/CCareaga/MiDaS/** # MIT | https://github.com/CCareaga/MiDaS/blob/HEAD/LICENSE
+github.com/CCareaga/chrislib/** # MIT（仓库没有许可证，按同一所有者的其他仓库处理） | https://github.com/CCareaga/MiDaS/blob/HEAD/LICENSE
+github.com/Canop/broot/** # MIT | https://github.com/Canop/broot/blob/HEAD/LICENSE
+github.com/Comfy-Org/ComfyUI/** # GPL-3.0 | https://github.com/Comfy-Org/ComfyUI/blob/HEAD/LICENSE
+github.com/Crescent617/yomi/** # AGPL-3.0 | https://github.com/Crescent617/yomi/blob/HEAD/LICENSE
+github.com/DaoCloud/charts-syncer/** # Apache-2.0 | https://github.com/DaoCloud/charts-syncer/blob/HEAD/LICENSE
+github.com/EasternJournalist/utils3d/** # MIT | https://github.com/EasternJournalist/utils3d/blob/HEAD/LICENSE
+github.com/FahadAlAlawi/Basalt-RTX40/** # MIT | https://github.com/FahadAlAlawi/Basalt-RTX40/blob/HEAD/LICENSE
+github.com/FongMi/Release/** # GPL-3.0（仓库没有许可证，按同一所有者的其他仓库处理） | https://github.com/FongMi/TV/blob/HEAD/LICENSE.md
+github.com/GopeedLab/gopeed/** # GPL-3.0 | https://github.com/GopeedLab/gopeed/blob/HEAD/LICENSE
+github.com/HBAI-Ltd/Toonflow-app/** # MIT | https://github.com/HBAI-Ltd/Toonflow-app/blob/HEAD/LICENSE
+github.com/HLoongDev/Lumedesktop/** # AGPL-3.0 | https://github.com/HloongDev/Lumedesktop/blob/HEAD/LICENSE
+github.com/HYGON-AI/k8s-hcu-device-plugin/** # Apache-2.0 | https://raw.githubusercontent.com/Hygon-AI/k8s-hcu-device-plugin/master/LICENSE
+github.com/HloongDev/Lumedesktop/** # AGPL-3.0 | https://github.com/HloongDev/Lumedesktop/blob/HEAD/LICENSE
+github.com/KaringX/clashmi/** # GPL-3.0 | https://github.com/KaringX/clashmi/blob/HEAD/LICENSE
+github.com/KitionAI/kition/** # Apache-2.0 | https://github.com/KitionAI/kition/blob/HEAD/LICENSE
+github.com/KnifeLemon/Filee/** # MIT | https://github.com/KnifeLemon/Filee/blob/HEAD/LICENSE
+github.com/KwaiVGI/LivePortrait/** # MIT（有条件：所含 InsightFace 模型仅限非商业研究用途） | https://raw.githubusercontent.com/KlingAIResearch/LivePortrait/main/LICENSE
+github.com/LibreSpark/LibreTV/** # AGPL-3.0 | https://github.com/LibreSpark/LibreTV/blob/HEAD/LICENSE
+github.com/LinuxSuRen/api-testing/** # Apache-2.0 | https://github.com/LinuxSuRen/api-testing/blob/HEAD/LICENSE
+github.com/LostRuins/koboldcpp/** # AGPL-3.0 | https://github.com/LostRuins/koboldcpp/blob/HEAD/LICENSE.md
+github.com/Matkurban/fpack/** # MIT | https://github.com/Matkurban/fpack/blob/HEAD/LICENSE
+github.com/MetaCubeX/ClashMetaForAndroid/** # GPL-3.0 | https://github.com/MetaCubeX/ClashMetaForAndroid/blob/HEAD/LICENSE
+github.com/MetaCubeX/metacubexd/** # MIT | https://github.com/MetaCubeX/metacubexd/blob/HEAD/LICENSE
+github.com/MetaCubeX/mihomo/** # MIT | https://github.com/MetaCubeX/mihomo/blob/HEAD/LICENSE
+github.com/Mirantis/cri-dockerd/** # Apache-2.0 | https://github.com/Mirantis/cri-dockerd/blob/HEAD/LICENSE
+github.com/NVIDIA-RTX/Streamline/archive/** # MIT（有条件：仅限 2.7.32 及之后的源码，更早的源码包含 NVIDIA 专有 DLL） | https://github.com/NVIDIA-RTX/Streamline/blob/HEAD/license.txt
+github.com/NVIDIA/nvidia-container-toolkit/** # Apache-2.0 | https://github.com/NVIDIA/nvidia-container-toolkit/blob/HEAD/LICENSE
+github.com/Niko1221/Strata/** # MIT | https://github.com/Niko1221/Strata/blob/HEAD/LICENSE
+github.com/ONLYOFFICE/onlyoffice-nextcloud/** # AGPL-3.0 | https://github.com/ONLYOFFICE/onlyoffice-nextcloud/blob/HEAD/LICENSE
+github.com/OpenTalker/SadTalker/** # Apache-2.0 | https://raw.githubusercontent.com/OpenTalker/SadTalker/main/LICENSE
+github.com/Perfare/AssetStudio/** # MIT | https://github.com/Perfare/AssetStudio/blob/HEAD/LICENSE
+github.com/PowerShell/Win32-OpenSSH/** # BSD | https://raw.githubusercontent.com/PowerShell/openssh-portable/latestw_all/LICENCE
+github.com/Predidit/Kazumi/** # GPL-3.0 | https://github.com/Predidit/Kazumi/blob/HEAD/LICENSE
+github.com/Project-HAMi/ascend-device-plugin/** # Apache-2.0（仓库没有许可证，按同一所有者的其他仓库处理） | https://github.com/Project-HAMi/HAMi/blob/HEAD/LICENSE
+github.com/Ray-lea/Argus/** # AGPL-3.0 | https://github.com/Ray-lea/Argus/blob/HEAD/LICENSE
+github.com/RedLnx-dev/redlnx/** # AGPL-3.0 | https://github.com/RedLnx-dev/redlnx/blob/HEAD/LICENSE
+github.com/Roblox/nomad-driver-containerd/** # Apache-2.0 | https://github.com/Roblox/nomad-driver-containerd/blob/HEAD/LICENSE
+github.com/RoutineMiku/apkstart/** # MIT | https://github.com/RoutineMiku/apkstart/blob/HEAD/LICENSE
+github.com/RustingStudio/RustingStrata/** # RustingStrata License 1.0 | https://raw.githubusercontent.com/RustingStudio/RustingStrata/main/LICENSE.md
+github.com/Schniz/fnm/** # GPL-3.0 | https://github.com/Schniz/fnm/blob/HEAD/LICENSE
+github.com/ShumaMeme/MeKit/** # 自定义许可（允许免费原样分享，禁止收费分发和修改后再分发） | https://github.com/ShumaMeme/MeKit/blob/HEAD/README.md
+github.com/ShyVortex/dlss-unlocked/archive/** # MIT | https://github.com/ShyVortex/dlss-unlocked/blob/HEAD/LICENSE
+github.com/ShyVortex/dlss-unlocked/releases/download/*/dlss-unlocked-core-* # MIT / GPL-3.0 | https://github.com/ShyVortex/dlss-unlocked/blob/HEAD/LICENSE ; https://github.com/ShyVortex/OptiScaler-NR-PreSR-MFG/blob/HEAD/LICENSE
+github.com/Smart-Paocai/VioletToolBox/** # GPL-3.0 | https://github.com/Smart-Paocai/VioletToolBox/blob/HEAD/LICENSE
+github.com/SpriteOvO/AirPodsDesktop/** # GPL-3.0 | https://github.com/SpriteOvO/AirPodsDesktop/blob/HEAD/LICENSE
+github.com/TMElyralab/MuseTalk/** # MIT | https://github.com/TMElyralab/MuseTalk/blob/HEAD/LICENSE
+github.com/UserUnknownFactor/innoextract_win/** # Zlib | https://raw.githubusercontent.com/UserUnknownFactor/innoextract_win/master/LICENSE
+github.com/Vigilans/cri-dockerd/** # Apache-2.0 | https://github.com/Vigilans/cri-dockerd/blob/HEAD/LICENSE
+github.com/VirtualDrivers/Virtual-Display-Driver/** # MIT | https://github.com/VirtualDrivers/Virtual-Display-Driver/blob/HEAD/LICENSE
+github.com/WebAssembly/binaryen/** # Apache-2.0 | https://github.com/WebAssembly/binaryen/blob/HEAD/LICENSE
+github.com/WebAssembly/wasi-sdk/** # Apache-2.0 | https://github.com/WebAssembly/wasi-sdk/blob/HEAD/LICENSE
+github.com/XeTrinityz/BmSDK-AK/** # MIT | https://github.com/XeTrinityz/BmSDK-AK/blob/HEAD/LICENSE.md
+github.com/abiosoft/colima-core/** # MIT | https://github.com/abiosoft/colima-core/blob/HEAD/LICENSE
+github.com/actions/runner/** # MIT | https://github.com/actions/runner/blob/HEAD/LICENSE
+github.com/adoptium/temurin11-binaries/** # GPL-2.0 WITH Classpath-exception-2.0 | https://github.com/openjdk/jdk/blob/HEAD/LICENSE
+github.com/adoptium/temurin17-binaries/** # GPL-2.0 WITH Classpath-exception-2.0 | https://github.com/openjdk/jdk/blob/HEAD/LICENSE
+github.com/adoptium/temurin21-binaries/** # GPL-2.0 WITH Classpath-exception-2.0 | https://github.com/openjdk/jdk/blob/HEAD/LICENSE
+github.com/adoptium/temurin25-binaries/** # GPL-2.0 WITH Classpath-exception-2.0 | https://github.com/openjdk/jdk/blob/HEAD/LICENSE
+github.com/adoptium/temurin8-binaries/** # GPL-2.0 WITH Classpath-exception-2.0 | https://github.com/openjdk/jdk/blob/HEAD/LICENSE
+github.com/agalwood/Motrix/releases/download/*/*.AppImage # MIT | https://github.com/agalwood/Motrix/blob/HEAD/LICENSE
+github.com/agalwood/Motrix/releases/download/*/*.deb # MIT | https://github.com/agalwood/Motrix/blob/HEAD/LICENSE
+github.com/agalwood/Motrix/releases/download/*/*.exe # MIT | https://github.com/agalwood/Motrix/blob/HEAD/LICENSE
+github.com/agalwood/Motrix/releases/download/*/*.pacman # MIT | https://github.com/agalwood/Motrix/blob/HEAD/LICENSE
+github.com/agalwood/Motrix/releases/download/*/*.rpm # MIT | https://github.com/agalwood/Motrix/blob/HEAD/LICENSE
+github.com/agalwood/Motrix/releases/download/v1.*/** # MIT | https://github.com/agalwood/Motrix/blob/HEAD/LICENSE
+github.com/agent-substrate/substrate/** # Apache-2.0 | https://github.com/agent-substrate/substrate/blob/HEAD/LICENSE
+github.com/alfworld/alfworld/** # MIT | https://github.com/alfworld/alfworld/blob/HEAD/LICENSE
+github.com/alibaba/canal/** # Apache-2.0 | https://github.com/alibaba/canal/blob/HEAD/LICENSE.txt
+github.com/alibaba/hybridnet/** # Apache-2.0 | https://github.com/alibaba/hybridnet/blob/HEAD/LICENSE
+github.com/alibaba/nacos/** # Apache-2.0 | https://github.com/alibaba/nacos/blob/HEAD/LICENSE
+github.com/amir1376/ab-download-manager/** # Apache-2.0 | https://github.com/amir1376/ab-download-manager/blob/HEAD/LICENSE
+github.com/ankidroid/Anki-Android/** # GPL-3.0 | https://github.com/ankidroid/Anki-Android/blob/HEAD/COPYING
+github.com/apache/iotdb-extras/** # Apache-2.0 | https://github.com/apache/iotdb-extras/blob/HEAD/LICENSE
+github.com/apache/spark-kubernetes-operator/** # Apache-2.0 | https://github.com/apache/spark-kubernetes-operator/blob/HEAD/LICENSE
+github.com/appium/WebDriverAgent/** # BSD-3-Clause | https://raw.githubusercontent.com/appium/WebDriverAgent/master/LICENSE
+github.com/aquasecurity/trivy/** # Apache-2.0 | https://github.com/aquasecurity/trivy/blob/HEAD/LICENSE
+github.com/argoproj/argo-cd/** # Apache-2.0 | https://github.com/argoproj/argo-cd/blob/HEAD/LICENSE
+github.com/argoproj/argo-helm/** # Apache-2.0 | https://github.com/argoproj/argo-helm/blob/HEAD/LICENSE
+github.com/argoproj/argo-workflows/** # Apache-2.0 | https://github.com/argoproj/argo-workflows/blob/HEAD/LICENSE
+github.com/aria2/aria2/** # GPL-2.0 | https://github.com/aria2/aria2/blob/HEAD/COPYING
+github.com/astral-sh/python-build-standalone/** # MPL-2.0 | https://github.com/astral-sh/python-build-standalone/blob/HEAD/LICENSE
+github.com/astral-sh/uv/** # Apache-2.0 / MIT | https://github.com/astral-sh/uv/blob/HEAD/LICENSE-APACHE ; https://github.com/astral-sh/uv/blob/HEAD/LICENSE-MIT
+github.com/atkrad/wait4x/** # Apache-2.0 | https://github.com/atkrad/wait4x/blob/HEAD/LICENSE
+github.com/babalae/better-genshin-impact/** # GPL-3.0 | https://github.com/babalae/better-genshin-impact/blob/HEAD/LICENSE
+github.com/bazelbuild/bazel/** # Apache-2.0 | https://github.com/bazelbuild/bazel/blob/HEAD/LICENSE
+github.com/bazelbuild/bazelisk/** # Apache-2.0 | https://github.com/bazelbuild/bazelisk/blob/HEAD/LICENSE
+github.com/brunodev85/winlator/** # LGPL-2.1 | https://github.com/brunodev85/winlator/blob/HEAD/LICENSE
+github.com/bufbuild/buf/** # Apache-2.0 | https://github.com/bufbuild/buf/blob/HEAD/LICENSE
+github.com/bytecodealliance/ComponentizeJS/** # Apache-2.0 | https://github.com/bytecodealliance/ComponentizeJS/blob/HEAD/LICENSE
+github.com/bytecodealliance/StarlingMonkey/** # Apache-2.0 | https://github.com/bytecodealliance/StarlingMonkey/blob/HEAD/LICENSE
+github.com/bytecodealliance/wasm-tools/** # Apache-2.0 / MIT | https://github.com/bytecodealliance/wasm-tools/blob/HEAD/LICENSE-APACHE ; https://github.com/bytecodealliance/wasm-tools/blob/HEAD/LICENSE-MIT
+github.com/bytecodealliance/wasmtime/** # Apache-2.0 | https://github.com/bytecodealliance/wasmtime/blob/HEAD/LICENSE
+github.com/bytecodealliance/weval/** # Apache-2.0 | https://github.com/bytecodealliance/weval/blob/HEAD/LICENSE
+github.com/bytecodealliance/wizer/** # Apache-2.0 | https://github.com/bytecodealliance/wizer/blob/HEAD/LICENSE
+github.com/cargo-bins/cargo-binstall/** # GPL-3.0 | https://github.com/cargo-bins/cargo-binstall/blob/HEAD/crates/bin/LICENSE
+github.com/ccch1mneyyy/dsh-Go/** # AGPL-3.0 | https://github.com/ccch1mneyyy/dsh-Go/blob/HEAD/LICENSE
+github.com/ceph/ceph/** # LGPL-2.1 / LGPL-3.0 | https://raw.githubusercontent.com/ceph/ceph/main/COPYING
+github.com/cert-manager/cert-manager/** # Apache-2.0 | https://github.com/cert-manager/cert-manager/blob/HEAD/LICENSE
+github.com/charmbracelet/glow/** # MIT | https://github.com/charmbracelet/glow/blob/HEAD/LICENSE
+github.com/chartmuseum/helm-push/** # Apache-2.0 | https://github.com/chartmuseum/helm-push/blob/HEAD/LICENSE
+github.com/cheng8214/LenoMusic/** # Apache-2.0 | https://github.com/cheng8214/LenoMusic/blob/HEAD/LICENSE
+github.com/chthollyphile/folia-major/** # AGPL-3.0 | https://github.com/chthollyphile/folia-major/blob/HEAD/LICENSE
+github.com/cilium/cilium-cli/** # Apache-2.0 | https://github.com/cilium/cilium-cli/blob/HEAD/LICENSE
+github.com/cilium/hubble/** # Apache-2.0 | https://github.com/cilium/hubble/blob/HEAD/LICENSE
+github.com/clash-verge-rev/clash-verge-rev/** # GPL-3.0 | https://github.com/clash-verge-rev/clash-verge-rev/blob/HEAD/LICENSE
+github.com/cli/cli/** # MIT | https://github.com/cli/cli/blob/HEAD/LICENSE
+github.com/cloudflare/cfssl/** # BSD-2-Clause | https://github.com/cloudflare/cfssl/blob/HEAD/LICENSE
+github.com/cloudflare/cloudflared/** # Apache-2.0 | https://github.com/cloudflare/cloudflared/blob/HEAD/LICENSE
+github.com/colmap/colmap/** # BSD-3-Clause | https://github.com/colmap/colmap/blob/HEAD/LICENSE
+github.com/conda-forge/miniforge/** # BSD-3-Clause | https://raw.githubusercontent.com/conda-forge/miniforge/main/LICENSE
+github.com/containerd/containerd/** # Apache-2.0 | https://github.com/containerd/containerd/blob/HEAD/LICENSE
+github.com/containerd/nerdctl/** # Apache-2.0 | https://github.com/containerd/nerdctl/blob/HEAD/LICENSE
+github.com/containernetworking/plugins/** # Apache-2.0 | https://github.com/containernetworking/plugins/blob/HEAD/LICENSE
+github.com/containers/crun/** # GPL-2.0 | https://github.com/containers/crun/blob/HEAD/COPYING
+github.com/coredns/coredns/** # Apache-2.0 | https://github.com/coredns/coredns/blob/HEAD/LICENSE
+github.com/coreos/flannel/** # Apache-2.0 | https://github.com/coreos/flannel/blob/HEAD/LICENSE
+github.com/corrosion-rs/corrosion/** # MIT | https://github.com/corrosion-rs/corrosion/blob/HEAD/LICENSE
+github.com/cpm-cmake/CPM.cmake/** # MIT | https://github.com/cpm-cmake/CPM.cmake/blob/HEAD/LICENSE
+github.com/crazyscot/qcp/** # AGPL-3.0 | https://github.com/crazyscot/qcp/blob/HEAD/LICENSE
+github.com/cx342662/CatTV/** # AGPL-3.0 | https://github.com/cx342662/CatTV/blob/HEAD/LICENSE
+github.com/dashdogy/MFG-Unlocker/** # MIT / Intel Simplified Software License（有条件：内含由 Intel XeSS SDK 修改而来的程序数据，按 Intel 条款分发） | https://github.com/dashdogy/MFG-Unlocker/blob/HEAD/LICENSE ; https://github.com/dashdogy/MFG-Unlocker/blob/HEAD/NOTICE.md
+github.com/dbeaver/dbeaver/** # Apache-2.0 | https://github.com/dbeaver/dbeaver/blob/HEAD/LICENSE.md
+github.com/dependency-check/dependency-check-sonar-plugin/** # LGPL-3.0 | https://raw.githubusercontent.com/dependency-check/dependency-check-sonar-plugin/master/README.md
+github.com/derailed/k9s/** # Apache-2.0 | https://github.com/derailed/k9s/blob/HEAD/LICENSE
+github.com/docker/buildx/** # Apache-2.0 | https://github.com/docker/buildx/blob/HEAD/LICENSE
+github.com/docker/compose/** # Apache-2.0 | https://github.com/docker/compose/blob/HEAD/LICENSE
+github.com/dscharrer/innoextract/** # Zlib | https://raw.githubusercontent.com/dscharrer/innoextract/master/LICENSE
+github.com/dtapps/allinssl_plugins/** # MIT（仓库没有许可证，按同一所有者的其他仓库处理） | https://github.com/dtapps/kai/blob/HEAD/LICENSE
+github.com/dtapps/kai/** # MIT | https://github.com/dtapps/kai/blob/HEAD/LICENSE
+github.com/duckdb/duckdb/** # MIT | https://github.com/duckdb/duckdb/blob/HEAD/LICENSE
+github.com/dyang886/Game-Cheats-Manager/** # GPL-3.0 | https://github.com/dyang886/Game-Cheats-Manager/blob/HEAD/LICENSE.txt
+github.com/emptylower/STS2-Game-Lobby/** # GPL-3.0 | https://github.com/emptylower/STS2-Game-Lobby/blob/HEAD/LICENSE
+github.com/envoyproxy/gateway/** # Apache-2.0 | https://github.com/envoyproxy/gateway/blob/HEAD/LICENSE
+github.com/etcd-io/etcd/** # Apache-2.0 | https://github.com/etcd-io/etcd/blob/HEAD/LICENSE
+github.com/facebook/zstd/** # BSD-3-Clause / GPL-2.0 | https://raw.githubusercontent.com/facebook/zstd/dev/LICENSE
+github.com/facebookresearch/sam2/** # Apache-2.0 | https://github.com/facebookresearch/sam2/blob/HEAD/LICENSE
+github.com/fatedier/frp/** # Apache-2.0 | https://github.com/fatedier/frp/blob/HEAD/LICENSE
+github.com/flannel-io/flannel/** # Apache-2.0 | https://github.com/flannel-io/flannel/blob/HEAD/LICENSE
+github.com/flashinfer-ai/flashinfer/** # Apache-2.0 | https://github.com/flashinfer-ai/flashinfer/blob/HEAD/LICENSE
+github.com/fortio/fortio/** # Apache-2.0 | https://github.com/fortio/fortio/blob/HEAD/LICENSE
+github.com/ggml-org/llama.cpp/** # MIT / LicenseRef-NVIDIA-CUDA-EULA（有条件：cudart 包含 CUDA 运行库，只能随应用按 NVIDIA EULA 分发） | https://github.com/ggml-org/llama.cpp/blob/HEAD/LICENSE ; https://docs.nvidia.com/cuda/eula/index.html
+github.com/git-lfs/git-lfs/** # MIT | https://raw.githubusercontent.com/git-lfs/git-lfs/main/LICENSE.md
+github.com/github/gitignore/** # CC0-1.0 | https://github.com/github/gitignore/blob/HEAD/LICENSE
+github.com/gitleaks/gitleaks/** # MIT | https://github.com/gitleaks/gitleaks/blob/HEAD/LICENSE
+github.com/go-task/task/** # MIT | https://github.com/go-task/task/blob/HEAD/LICENSE
+github.com/godotengine/godot/** # MIT | https://github.com/godotengine/godot/blob/HEAD/LICENSE.txt
+github.com/goharbor/harbor/** # Apache-2.0 | https://github.com/goharbor/harbor/blob/HEAD/LICENSE
+github.com/gohugoio/hugo/** # Apache-2.0 | https://github.com/gohugoio/hugo/blob/HEAD/LICENSE
+github.com/golangci/golangci-lint/** # GPL-3.0 | https://github.com/golangci/golangci-lint/blob/HEAD/LICENSE
+github.com/google/cadvisor/** # Apache-2.0 | https://raw.githubusercontent.com/google/cadvisor/master/LICENSE
+github.com/google/go-containerregistry/** # Apache-2.0 | https://github.com/google/go-containerregistry/blob/HEAD/LICENSE
+github.com/google/yamlfmt/** # Apache-2.0 | https://github.com/google/yamlfmt/blob/HEAD/LICENSE
+github.com/googlefonts/noto-cjk/** # OFL-1.1 | https://raw.githubusercontent.com/googlefonts/noto-cjk/main/Sans/LICENSE
+github.com/goreleaser/goreleaser/** # MIT | https://github.com/goreleaser/goreleaser/blob/HEAD/LICENSE.md
+github.com/goreleaser/nfpm/** # MIT | https://github.com/goreleaser/nfpm/blob/HEAD/LICENSE.md
+github.com/gotestyourself/gotestsum/** # Apache-2.0 | https://github.com/gotestyourself/gotestsum/blob/HEAD/LICENSE
+github.com/gpustack/gguf-parser-go/** # MIT | https://github.com/gpustack/gguf-parser-go/blob/HEAD/LICENSE
+github.com/gradle/gradle-distributions/** # Apache-2.0 | https://github.com/gradle/gradle-distributions/blob/HEAD/LICENSE
+github.com/grafana-community/helm-charts/** # Apache-2.0 | https://github.com/grafana-community/helm-charts/blob/HEAD/LICENSE
+github.com/grafana/helm-charts/** # Apache-2.0 | https://github.com/grafana/helm-charts/blob/HEAD/LICENSE
+github.com/grafana/loki/** # AGPL-3.0 | https://github.com/grafana/loki/blob/HEAD/LICENSE
+github.com/helmfile/helmfile/** # MIT | https://github.com/helmfile/helmfile/blob/HEAD/LICENSE
+github.com/hgtuj5688/tvbox-desktop/** # MIT | https://github.com/hgtuj5688/tvbox-desktop/blob/HEAD/LICENSE
+github.com/home-assistant/operating-system/** # Apache-2.0 | https://github.com/home-assistant/operating-system/blob/HEAD/LICENSE
+github.com/honeok/honeok/** # MIT | https://github.com/honeok/honeok/blob/HEAD/LICENSE
+github.com/huggingface/transformers/** # Apache-2.0 | https://github.com/huggingface/transformers/blob/HEAD/LICENSE
+github.com/iCosiSenpai/age-of-decomp/** # GPL-3.0 | https://github.com/iCosiSenpai/age-of-decomp/blob/HEAD/LICENSE
+github.com/intel/xess/** # Intel Simplified Software License | https://raw.githubusercontent.com/intel/xess/main/LICENSE.txt
+github.com/ip7z/7zip/** # LGPL-2.1-or-later / BSD-3-Clause / unRAR 限制条款 | https://github.com/ip7z/7zip/blob/HEAD/DOC/License.txt
+github.com/istio/istio/** # Apache-2.0 | https://github.com/istio/istio/blob/HEAD/LICENSE
+github.com/itchyny/gojq/** # MIT | https://github.com/itchyny/gojq/blob/HEAD/LICENSE
+github.com/jackotom/hongguo-drama/** # GPL-3.0 | https://github.com/jackotom/hongguo-drama/blob/HEAD/LICENSE
+github.com/jandelgado/gcov2lcov/** # MIT | https://github.com/jandelgado/gcov2lcov/blob/HEAD/LICENSE
+github.com/jesdga95/basalt/** # MIT | https://github.com/jesdga95/basalt/blob/HEAD/LICENSE
+github.com/jgraph/drawio-desktop/** # GPL-3.0 | https://github.com/jgraph/drawio-desktop/blob/HEAD/LICENSE
+github.com/jialmaster/SillyDroid/** # PolyForm-Noncommercial-1.0.0 | https://github.com/jialmaster/SillyDroid/blob/HEAD/LICENSE
+github.com/jqlang/jq/** # MIT | https://raw.githubusercontent.com/jqlang/jq/master/COPYING
+github.com/jub0t/Concat/** # AGPL-3.0 | https://github.com/jub0t/Concat/blob/HEAD/LICENSE
+github.com/jupyterlab/jupyterlab-desktop/** # BSD-3-Clause | https://github.com/jupyterlab/jupyterlab-desktop/blob/HEAD/LICENSE
+github.com/jycao2/hongguoTV/** # GPL-3.0 | https://github.com/jycao2/hongguoTV/blob/HEAD/LICENSE
+github.com/k2-fsa/sherpa-onnx/** # Apache-2.0 | https://github.com/k2-fsa/sherpa-onnx/blob/HEAD/LICENSE
+github.com/k3d-io/k3d/** # MIT | https://github.com/k3d-io/k3d/blob/HEAD/LICENSE
+github.com/k3s-io/k3s/** # Apache-2.0 | https://github.com/k3s-io/k3s/blob/HEAD/LICENSE
+github.com/k8s-at-home/charts/** # Apache-2.0 | https://github.com/k8s-at-home/charts/blob/HEAD/LICENSE
+github.com/kagent-dev/substrate/** # Apache-2.0 | https://github.com/kagent-dev/substrate/blob/HEAD/LICENSE
+github.com/kata-containers/kata-containers/** # Apache-2.0 | https://github.com/kata-containers/kata-containers/blob/HEAD/LICENSE
+github.com/kdrcoding/bmw-headunit-carplay/** # GPL-3.0 | https://github.com/kdrcoding/bmw-headunit-carplay/blob/HEAD/LICENSE
+github.com/komari-monitor/komari-agent/** # MIT | https://github.com/komari-monitor/komari-agent/blob/HEAD/LICENSE
+github.com/komi-store/komi-store/** # Apache-2.0 | https://github.com/komi-store/komi-store/blob/HEAD/LICENSE
+github.com/krallin/tini/** # MIT | https://github.com/krallin/tini/blob/HEAD/LICENSE
+github.com/kubean-io/kubean/** # Apache-2.0 | https://github.com/kubean-io/kubean/blob/HEAD/LICENSE
+github.com/kubeedge/kubeedge/** # Apache-2.0 | https://github.com/kubeedge/kubeedge/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/controller-runtime/** # Apache-2.0 | https://github.com/kubernetes-sigs/controller-runtime/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/controller-tools/** # Apache-2.0 | https://github.com/kubernetes-sigs/controller-tools/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/cri-tools/** # Apache-2.0 | https://github.com/kubernetes-sigs/cri-tools/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/gateway-api/** # Apache-2.0 | https://github.com/kubernetes-sigs/gateway-api/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/headlamp/** # Apache-2.0 | https://github.com/kubernetes-sigs/headlamp/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/kind/** # Apache-2.0 | https://github.com/kubernetes-sigs/kind/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/kubebuilder/** # Apache-2.0 | https://github.com/kubernetes-sigs/kubebuilder/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/kubespray/** # Apache-2.0 | https://github.com/kubernetes-sigs/kubespray/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/kustomize/** # Apache-2.0 | https://github.com/kubernetes-sigs/kustomize/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/kwok/** # Apache-2.0 | https://github.com/kubernetes-sigs/kwok/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/metrics-server/** # Apache-2.0 | https://github.com/kubernetes-sigs/metrics-server/blob/HEAD/LICENSE
+github.com/kubernetes-sigs/vsphere-csi-driver/** # Apache-2.0 | https://github.com/kubernetes-sigs/vsphere-csi-driver/blob/HEAD/LICENSE
+github.com/kubernetes/ingress-nginx/** # Apache-2.0 | https://github.com/kubernetes/ingress-nginx/blob/HEAD/LICENSE
+github.com/kubernetes/kubernetes/** # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+github.com/kubernetes/minikube/** # Apache-2.0 | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE
+github.com/kubesphere/kubekey/** # Apache-2.0 | https://github.com/kubesphere/kubekey/blob/HEAD/LICENSE
+github.com/l0ng-ai/openidea/** # Apache-2.0 | https://github.com/l0ng-ai/openidea/blob/HEAD/LICENSE
+github.com/langgenius/dify/** # Apache-2.0（修改版） | https://raw.githubusercontent.com/langgenius/dify/main/LICENSE
+github.com/leejet/stable-diffusion.cpp/** # MIT | https://github.com/leejet/stable-diffusion.cpp/blob/HEAD/LICENSE
+github.com/letilav0/VISE/** # MIT | https://github.com/letilav0/VISE/blob/HEAD/LICENSE
+github.com/letsencrypt/pebble/** # MPL-2.0 | https://github.com/letsencrypt/pebble/blob/HEAD/LICENSE
+github.com/lework/skopeo-binary/** # MIT | https://github.com/lework/skopeo-binary/blob/HEAD/LICENSE
+github.com/libsdl-org/SDL/** # Zlib | https://github.com/libsdl-org/SDL/blob/HEAD/LICENSE.txt
+github.com/libvips/libvips/** # LGPL-2.1 | https://github.com/libvips/libvips/blob/HEAD/LICENSE
+github.com/lima-vm/lima/** # Apache-2.0 | https://github.com/lima-vm/lima/blob/HEAD/LICENSE
+github.com/linuxsuren/http-downloader/** # MIT | https://github.com/LinuxSuRen/http-downloader/blob/HEAD/LICENSE
+github.com/linuxsuren/pi-panel/** # MIT | https://github.com/LinuxSuRen/pi-panel/blob/HEAD/LICENSE
+github.com/lipku/LiveTalking/** # Apache-2.0 | https://github.com/lipku/LiveTalking/blob/HEAD/LICENSE
+github.com/liuchuancong/pure_live/** # AGPL-3.0 | https://github.com/liuchuancong/pure_live/blob/HEAD/LICENSE
+github.com/localsend/localsend/** # Apache-2.0 | https://github.com/localsend/localsend/blob/HEAD/LICENSE
+github.com/longhorn/charts/** # Apache-2.0 | https://github.com/longhorn/charts/blob/HEAD/LICENSE
+github.com/lshqqytiger/ZLUDA/** # Apache-2.0 / MIT | https://github.com/lshqqytiger/ZLUDA/blob/HEAD/LICENSE-APACHE ; https://github.com/lshqqytiger/ZLUDA/blob/HEAD/LICENSE-MIT
+github.com/ltaoo/wx_channels_download/** # MIT + Commons Clause | https://raw.githubusercontent.com/ltaoo/wx_channels_download/main/LICENSE
+github.com/lyswhut/lx-music-desktop/** # Apache-2.0 | https://github.com/lyswhut/lx-music-desktop/blob/HEAD/LICENSE
+github.com/magnitudedev/magnitude/** # Apache-2.0 | https://github.com/magnitudedev/magnitude/blob/HEAD/LICENSE
+github.com/margbug01/MyDouyin/** # Apache-2.0 | https://github.com/margbug01/MyDouyin/blob/HEAD/LICENSE
+github.com/mgoltzsche/podman-static/** # Apache-2.0 | https://github.com/mgoltzsche/podman-static/blob/HEAD/LICENSE
+github.com/microsoft/WSL/** # MIT（有条件：发布包还含微软远程桌面、Direct3D 等专有组件，其再分发许可未核实） | https://github.com/microsoft/WSL/blob/HEAD/LICENSE ; https://github.com/microsoft/WSL/blob/HEAD/packages.config
+github.com/mifi/lossless-cut/** # GPL-2.0 | https://github.com/mifi/lossless-cut/blob/HEAD/LICENSE
+github.com/mikefarah/yq/** # MIT | https://github.com/mikefarah/yq/blob/HEAD/LICENSE
+github.com/mimoxh/damail_desktop/** # MIT | https://github.com/mimoxh/damail_desktop/blob/HEAD/LICENSE
+github.com/mltframework/shotcut/** # GPL-3.0 | https://github.com/mltframework/shotcut/blob/HEAD/COPYING
+github.com/moby/buildkit/** # Apache-2.0 | https://github.com/moby/buildkit/blob/HEAD/LICENSE
+github.com/moesnow/March7thAssistant/** # GPL-3.0 | https://github.com/moesnow/March7thAssistant/blob/HEAD/LICENSE
+github.com/mozilla/cbindgen/** # MPL-2.0 | https://github.com/mozilla/cbindgen/blob/HEAD/LICENSE
+github.com/mr-Native/PSWloader/** # PolyForm-Noncommercial-1.0.0 / GPL | https://github.com/mr-Native/PSWloader/blob/HEAD/LICENSE
+github.com/mvdan/sh/** # BSD-3-Clause | https://github.com/mvdan/sh/blob/HEAD/LICENSE
+github.com/mywpu/web2apk/** # MIT | https://github.com/mywpu/web2apk/blob/HEAD/LICENSE
+github.com/nats-io/k8s/** # Apache-2.0 | https://github.com/nats-io/k8s/blob/HEAD/LICENSE
+github.com/notepad-plus-plus/notepad-plus-plus/** # GPL-3.0 | https://raw.githubusercontent.com/notepad-plus-plus/notepad-plus-plus/master/LICENSE
+github.com/notofonts/noto-cjk/** # OFL-1.1 | https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/LICENSE
+github.com/nsgo-dev/nsgo/** # Apache-2.0 | https://raw.githubusercontent.com/nsgo-dev/nsgo/main/LICENSE
+github.com/nya-owo/cloudy/** # AGPL-3.0 | https://github.com/nya-owo/cloudy/blob/HEAD/LICENSE
+github.com/obsproject/obs-studio/** # GPL-2.0 | https://github.com/obsproject/obs-studio/blob/HEAD/COPYING
+github.com/ollama/ollama/** # MIT | https://github.com/ollama/ollama/blob/HEAD/LICENSE
+github.com/ontodev/robot/** # BSD-3-Clause | https://github.com/ontodev/robot/blob/HEAD/LICENSE.txt
+github.com/open-policy-agent/opa-docker-authz/** # Apache-2.0 | https://github.com/open-policy-agent/opa-docker-authz/blob/HEAD/LICENSE
+github.com/open-webui/open-terminal/** # MIT | https://github.com/open-webui/open-terminal/blob/HEAD/LICENSE
+github.com/opencontainers/runc/** # Apache-2.0 | https://github.com/opencontainers/runc/blob/HEAD/LICENSE
+github.com/openecos-projects/ics55_ecos_sram/** # Apache-2.0（仓库没有许可证，按同一所有者的其他仓库处理） | https://github.com/openecos-projects/icsprout55-pdk/blob/HEAD/LICENSE
+github.com/openssl/openssl/** # Apache-2.0 | https://github.com/openssl/openssl/blob/HEAD/LICENSE.txt
+github.com/opentofu/opentofu/** # MPL-2.0 | https://github.com/opentofu/opentofu/blob/HEAD/LICENSE
+github.com/oras-project/oras/** # Apache-2.0 | https://github.com/oras-project/oras/blob/HEAD/LICENSE
+github.com/patrickfav/uber-apk-signer/** # Apache-2.0 | https://github.com/patrickfav/uber-apk-signer/blob/HEAD/LICENSE
+github.com/pgsty/mc/** # AGPL-3.0 | https://github.com/pgsty/mc/blob/HEAD/LICENSE
+github.com/projectcalico/calico/** # Apache-2.0 | https://github.com/projectcalico/calico/blob/HEAD/LICENSE.md
+github.com/prometheus-community/helm-charts/** # Apache-2.0 | https://github.com/prometheus-community/helm-charts/blob/HEAD/LICENSE
+github.com/prometheus-operator/prometheus-operator/** # Apache-2.0 | https://github.com/prometheus-operator/prometheus-operator/blob/HEAD/LICENSE
+github.com/prometheus/alertmanager/** # Apache-2.0 | https://github.com/prometheus/alertmanager/blob/HEAD/LICENSE
+github.com/prometheus/node_exporter/** # Apache-2.0 | https://github.com/prometheus/node_exporter/blob/HEAD/LICENSE
+github.com/prometheus/prometheus/** # Apache-2.0 | https://github.com/prometheus/prometheus/blob/HEAD/LICENSE
+github.com/rancher/rke2/** # Apache-2.0 | https://github.com/rancher/rke2/blob/HEAD/LICENSE
+github.com/rclone/rclone/** # MIT | https://github.com/rclone/rclone/blob/HEAD/COPYING
+github.com/regclient/regclient/** # Apache-2.0 | https://github.com/regclient/regclient/blob/HEAD/LICENSE
+github.com/reteps/dockerfmt/** # MIT | https://github.com/reteps/dockerfmt/blob/HEAD/LICENSE
+github.com/rpm-software-management/dnf5/** # GPL-2.0-or-later / LGPL-2.1-or-later | https://raw.githubusercontent.com/rpm-software-management/dnf5/main/COPYING.md
+github.com/seaweedfs/seaweedfs/** # Apache-2.0 | https://github.com/seaweedfs/seaweedfs/blob/HEAD/LICENSE
+github.com/sfumato-ai/tela/** # BUSL-1.1 | https://raw.githubusercontent.com/sfumato-ai/tela/main/LICENSE
+github.com/sharkdp/fd/** # Apache-2.0 / MIT | https://github.com/sharkdp/fd/blob/HEAD/LICENSE-APACHE ; https://github.com/sharkdp/fd/blob/HEAD/LICENSE-MIT
+github.com/siderolabs/talos/** # MPL-2.0 | https://github.com/siderolabs/talos/blob/HEAD/LICENSE
+github.com/sigstore/cosign/** # Apache-2.0 | https://github.com/sigstore/cosign/blob/HEAD/LICENSE
+github.com/simplexai-labs/PolyStrata/** # MIT | https://github.com/simplexai-labs/PolyStrata/blob/HEAD/LICENSE
+github.com/songloft-org/songloft/** # Apache-2.0 | https://github.com/songloft-org/songloft/blob/HEAD/LICENSE
+github.com/spidernet-io/deployCilium/** # 仓库没有 LICENSE，按维护者决定放行（内含的 Cilium、Hubble、Tetragon 为 Apache-2.0） | https://github.com/spidernet-io/deployCilium ; https://github.com/cilium/cilium/blob/HEAD/LICENSE
+github.com/spotbugs/sonar-findbugs/** # LGPL-3.0 | https://raw.githubusercontent.com/spotbugs/sonar-findbugs/master/pom.xml
+github.com/sqlc-dev/sqlc/** # MIT | https://github.com/sqlc-dev/sqlc/blob/HEAD/LICENSE
+github.com/storytold/cadcraft/** # Apache-2.0 / MIT | https://github.com/storytold/cadcraft/blob/HEAD/LICENSE-APACHE ; https://github.com/storytold/cadcraft/blob/HEAD/LICENSE-MIT
+github.com/storytold/pdfcraft/** # Apache-2.0 / MIT | https://github.com/storytold/pdfcraft/blob/HEAD/LICENSE-APACHE ; https://github.com/storytold/pdfcraft/blob/HEAD/LICENSE-MIT
+github.com/strukturag/libheif/** # LGPL-3.0 | https://raw.githubusercontent.com/strukturag/libheif/master/COPYING
+github.com/super-productivity/super-productivity/** # MIT | https://github.com/super-productivity/super-productivity/blob/HEAD/LICENSE
+github.com/tauri-apps/binary-releases/** # MIT | https://github.com/tauri-apps/binary-releases/blob/HEAD/LICENSE
+github.com/tauri-apps/nsis-tauri-utils/** # Apache-2.0 / MIT | https://github.com/tauri-apps/nsis-tauri-utils/blob/HEAD/LICENSE_APACHE-2.0 ; https://github.com/tauri-apps/nsis-tauri-utils/blob/HEAD/LICENSE_MIT
+github.com/tgo-app-dev/vpipe/** # Apache-2.0 | https://github.com/tgo-app-dev/vpipe/blob/HEAD/LICENSE
+github.com/tiann/iDroid/** # GPL-3.0 | https://github.com/tiann/iDroid/blob/HEAD/LICENSE
+github.com/tianyu199509/deskbox/** # GPL-3.0 | https://github.com/Tianyu199509/DeskBox/blob/HEAD/LICENSE
+github.com/tidain/YunX-Desktop/** # AGPL-3.0 | https://github.com/tidain/YunX-Desktop/blob/HEAD/LICENSE
+github.com/topjohnwu/Magisk/** # GPL-3.0 | https://github.com/topjohnwu/Magisk/blob/HEAD/LICENSE
+github.com/tsunehimatoi/psd2live/** # GPL-3.0 | https://github.com/tsunehimatoi/psd2live/blob/HEAD/LICENSE
+github.com/tukaani-project/xz/** # 0BSD / GPL | https://raw.githubusercontent.com/tukaani-project/xz/master/COPYING
+github.com/ultralytics/assets/** # AGPL-3.0 | https://github.com/ultralytics/assets/blob/HEAD/LICENSE
+github.com/unkwsr/open-aim/** # MIT | https://raw.githubusercontent.com/unkwsr/open-aim/main/LICENSE
+github.com/upx/upx/** # GPL-2.0-or-later | https://raw.githubusercontent.com/upx/upx/devel/LICENSE
+github.com/v2fly/v2ray-core/** # MIT | https://github.com/v2fly/v2ray-core/blob/HEAD/LICENSE
+github.com/vivaui/viva/** # Apache-2.0 | https://github.com/vivaui/viva/blob/HEAD/LICENSE
+github.com/vllm-project/vllm/** # Apache-2.0 | https://github.com/vllm-project/vllm/blob/HEAD/LICENSE
+github.com/vmware-tanzu/helm-charts/** # Apache-2.0 | https://github.com/vmware-tanzu/helm-charts/blob/HEAD/LICENSE
+github.com/vmware-tanzu/velero/** # Apache-2.0 | https://github.com/vmware-tanzu/velero/blob/HEAD/LICENSE
+github.com/vmware/terraform-provider-vsphere/** # MPL-2.0 | https://github.com/vmware/terraform-provider-vsphere/blob/HEAD/LICENSE
+github.com/w3c/epubcheck/** # BSD-3-Clause | https://github.com/w3c/epubcheck/blob/HEAD/LICENSE.md
+github.com/wasilibs/go-sql-formatter/** # MIT | https://github.com/wasilibs/go-sql-formatter/blob/HEAD/LICENSE
+github.com/webadderallorg/Recordly/archive/** # AGPL-3.0 | https://github.com/webadderallorg/Recordly/blob/HEAD/LICENSE.md
+github.com/winboat-org/winboat/** # MIT | https://github.com/winboat-org/winboat/blob/HEAD/LICENSE
+github.com/wzshiming/repimage/** # Apache-2.0 | https://github.com/wzshiming/repimage/blob/HEAD/LICENSE
+github.com/xororz/local-dream/** # CC-BY-NC-4.0 | https://raw.githubusercontent.com/xororz/local-dream/master/LICENSE
+github.com/yannh/kubeconform/** # Apache-2.0 | https://github.com/yannh/kubeconform/blob/HEAD/LICENSE
+github.com/yetone/magpie-releases/** # MIT（仓库没有许可证，按同一所有者的其他仓库处理） | https://github.com/yetone/magpie/blob/HEAD/LICENSE
+github.com/youki-dev/youki/** # Apache-2.0 | https://github.com/youki-dev/youki/blob/HEAD/LICENSE
+github.com/yushua0808-cpu/dragon-codex-boot/** # MIT（有条件：随附视频不适用 MIT，须原样分发并保留说明） | https://github.com/yushua0808-cpu/dragon-codex-boot/blob/HEAD/LICENSE ; https://github.com/yushua0808-cpu/dragon-codex-boot/blob/HEAD/media/MEDIA_NOTICE.md
+helm.cilium.io/** # Apache-2.0 | https://github.com/cilium/cilium/blob/HEAD/LICENSE ; https://github.com/cilium/tetragon/blob/HEAD/LICENSE
+helm.goharbor.io/** # Apache-2.0 | https://raw.githubusercontent.com/goharbor/harbor-helm/main/LICENSE
+istio-release.storage.googleapis.com/charts/** # Apache-2.0 | https://github.com/istio/istio/blob/HEAD/LICENSE
+kind.sigs.k8s.io/dl/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/kind/main/LICENSE
+kubeovn.github.io/kube-ovn/** # Apache-2.0 | https://raw.githubusercontent.com/kubeovn/kube-ovn/master/LICENSE
+kubernetes-retired.github.io/dashboard/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-retired/dashboard/master/LICENSE
+kubernetes-sigs.github.io/nfs-subdir-external-provisioner/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes-sigs/nfs-subdir-external-provisioner/master/LICENSE
+kubernetes.github.io/ingress-nginx/** # Apache-2.0 | https://raw.githubusercontent.com/kubernetes/ingress-nginx/main/LICENSE
+nodejs.org/dist/** # MIT | https://raw.githubusercontent.com/nodejs/node/main/LICENSE
+nvidia.github.io/libnvidia-container/** # Apache-2.0 | https://github.com/NVIDIA/libnvidia-container/blob/HEAD/LICENSE ; https://github.com/NVIDIA/nvidia-container-toolkit/blob/HEAD/LICENSE ; https://github.com/NVIDIA/nvidia-container-runtime/blob/HEAD/LICENSE ; https://github.com/NVIDIA/nvidia-docker/blob/HEAD/LICENSE
+osv-vulnerabilities.storage.googleapis.com/** # CC0-1.0 / MIT / Apache-2.0 / BSD / CC-BY-4.0 / CC-BY-SA-4.0 / CC-BY-NC-ND-4.0（有条件：Chainguard、Wolfi 仅限非商业原样分发；Mageia、Root、TuxCare、UVI、VSCode、WordPress 等目录的数据来源未列出许可） | https://google.github.io/osv.dev/data/
+pypi.org/simple/** # 仅索引页，不含软件包 | https://docs.pypi.org/api/
+raw.githubusercontent.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK/** # AMD 自定义许可 / MIT | https://raw.githubusercontent.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK/main/docs/license.md
+raw.githubusercontent.com/Homebrew/homebrew-core/** # BSD-2-Clause | https://github.com/Homebrew/homebrew-core/blob/HEAD/LICENSE.txt
+raw.githubusercontent.com/Schniz/fnm/** # GPL-3.0 | https://github.com/Schniz/fnm/blob/HEAD/LICENSE
+raw.githubusercontent.com/argoproj/argo-cd/** # Apache-2.0 | https://github.com/argoproj/argo-cd/blob/HEAD/LICENSE
+raw.githubusercontent.com/cilium/charts/** # Apache-2.0 | https://github.com/cilium/cilium/blob/HEAD/LICENSE ; https://github.com/cilium/tetragon/blob/HEAD/LICENSE
+raw.githubusercontent.com/compose-spec/compose-go/** # Apache-2.0 | https://github.com/compose-spec/compose-go/blob/HEAD/LICENSE
+raw.githubusercontent.com/containerd/containerd/** # Apache-2.0 | https://github.com/containerd/containerd/blob/HEAD/LICENSE
+raw.githubusercontent.com/docker-library/docker/** # Apache-2.0 | https://github.com/docker-library/docker/blob/HEAD/LICENSE
+raw.githubusercontent.com/envoyproxy/gateway/** # Apache-2.0 | https://github.com/envoyproxy/gateway/blob/HEAD/LICENSE
+raw.githubusercontent.com/etcd-io/etcd/** # Apache-2.0 | https://github.com/etcd-io/etcd/blob/HEAD/LICENSE
+raw.githubusercontent.com/flannel-io/flannel/** # Apache-2.0 | https://github.com/flannel-io/flannel/blob/HEAD/LICENSE
+raw.githubusercontent.com/gfwlist/gfwlist/** # LGPL-2.1 | https://github.com/gfwlist/gfwlist/blob/HEAD/COPYING.txt
+raw.githubusercontent.com/golangci/golangci-lint/** # GPL-3.0 | https://github.com/golangci/golangci-lint/blob/HEAD/LICENSE
+raw.githubusercontent.com/koyeb/koyeb-docker-compose/** # Apache-2.0（仓库没有许可证，按同一所有者的其他仓库处理） | https://github.com/koyeb/koyeb-cli/blob/HEAD/LICENSE
+raw.githubusercontent.com/kubernetes-csi/csi-driver-nfs/** # Apache-2.0 | https://github.com/kubernetes-csi/csi-driver-nfs/blob/HEAD/LICENSE
+raw.githubusercontent.com/kubernetes-sigs/gateway-api/** # Apache-2.0 | https://github.com/kubernetes-sigs/gateway-api/blob/HEAD/LICENSE
+raw.githubusercontent.com/kubernetes-sigs/vsphere-csi-driver/** # Apache-2.0 | https://github.com/kubernetes-sigs/vsphere-csi-driver/blob/HEAD/LICENSE
+raw.githubusercontent.com/kubernetes/dashboard/** # Apache-2.0 | https://github.com/kubernetes/dashboard/blob/HEAD/LICENSE
+raw.githubusercontent.com/kubernetes/ingress-nginx/** # Apache-2.0 | https://github.com/kubernetes/ingress-nginx/blob/HEAD/LICENSE
+raw.githubusercontent.com/kubernetes/kubernetes/** # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+raw.githubusercontent.com/kubernetes/release/** # Apache-2.0 | https://github.com/kubernetes/release/blob/HEAD/LICENSE
+raw.githubusercontent.com/metallb/metallb/** # Apache-2.0 | https://github.com/metallb/metallb/blob/HEAD/LICENSE
+raw.githubusercontent.com/moby/moby/** # Apache-2.0 | https://github.com/moby/moby/blob/HEAD/LICENSE
+raw.githubusercontent.com/nginx/nginx-prometheus-exporter/** # Apache-2.0 | https://github.com/nginx/nginx-prometheus-exporter/blob/HEAD/LICENSE
+raw.githubusercontent.com/notofonts/noto-cjk/** # OFL-1.1 | https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/LICENSE
+raw.githubusercontent.com/oliver006/redis_exporter/** # MIT | https://github.com/oliver006/redis_exporter/blob/HEAD/LICENSE
+raw.githubusercontent.com/projectcalico/calico/** # Apache-2.0 | https://github.com/projectcalico/calico/blob/HEAD/LICENSE.md
+raw.githubusercontent.com/prometheus-community/helm-charts/** # Apache-2.0 | https://github.com/prometheus-community/helm-charts/blob/HEAD/LICENSE
+raw.githubusercontent.com/prometheus/mysqld_exporter/** # Apache-2.0 | https://github.com/prometheus/mysqld_exporter/blob/HEAD/LICENSE
+raw.githubusercontent.com/rancher/local-path-provisioner/** # Apache-2.0 | https://github.com/rancher/local-path-provisioner/blob/HEAD/LICENSE
+raw.githubusercontent.com/rfmoz/grafana-dashboards/** # Apache-2.0 | https://github.com/rfmoz/grafana-dashboards/blob/HEAD/LICENSE
+raw.githubusercontent.com/tigera/operator/** # Apache-2.0 | https://github.com/tigera/operator/blob/HEAD/LICENSE
+raw.githubusercontent.com/wzshiming/daocloud-mirror-speed-up/** # 版权方授权 | https://github.com/wzshiming/daocloud-mirror-speed-up
+raw.githubusercontent.com/xuxueli/xxl-job/** # GPL-3.0 | https://github.com/xuxueli/xxl-job/blob/HEAD/LICENSE
+raw.githubusercontent.com/yyuu/pyenv-installer/** # MIT | https://github.com/pyenv/pyenv-installer/blob/HEAD/LICENSE
+security.ubuntu.com/ubuntu/** # Ubuntu IP Policy（有条件：restricted、multiverse 含闭源包，只能随发行版原样再分发） | https://canonical.com/legal/intellectual-property-policy ; https://ubuntu.com/project/docs/how-ubuntu-is-made/concepts/package-archive/
+storage.googleapis.com/cri-o/artifacts/** # Apache-2.0 / GPL-2.0（发布包内含 crun） | https://github.com/cri-o/cri-o/blob/HEAD/LICENSE ; https://github.com/containers/crun/blob/HEAD/COPYING
+storage.googleapis.com/cri-o/conmon-rs/** # Apache-2.0 | https://github.com/containers/conmon-rs/blob/HEAD/LICENSE
+storage.googleapis.com/cri-o/latest-* # Apache-2.0 | https://github.com/cri-o/cri-o/blob/HEAD/LICENSE
+storage.googleapis.com/gvisor/releases/** # Apache-2.0 | https://github.com/google/gvisor/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/crictl/** # Apache-2.0 | https://github.com/kubernetes-sigs/cri-tools/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/docker/docker-* # Apache-2.0 | https://github.com/moby/moby/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/easy-rsa/** # GPL-2.0 | https://github.com/OpenVPN/easy-rsa/blob/HEAD/COPYING.md
+storage.googleapis.com/kubernetes-release/etcd/etcd-* # Apache-2.0 | https://github.com/etcd-io/etcd/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/flannel/** # Apache-2.0 | https://github.com/flannel-io/flannel/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/network-plugins/** # Apache-2.0 | https://github.com/containernetworking/plugins/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/node-problem-detector/** # Apache-2.0 | https://github.com/kubernetes/node-problem-detector/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/release/** # Apache-2.0 | https://github.com/kubernetes/kubernetes/blob/HEAD/LICENSE
+storage.googleapis.com/kubernetes-release/rkt/** # Apache-2.0 | https://github.com/rkt/rkt/blob/HEAD/LICENSE
+storage.googleapis.com/minikube/*.json # Apache-2.0 | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE
+storage.googleapis.com/minikube/drivers/** # Apache-2.0 | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE
+storage.googleapis.com/minikube/iso/** # Apache-2.0 / GPL-2.0（镜像由 Buildroot 构建，内含 Linux 内核） | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE ; https://github.com/torvalds/linux/blob/HEAD/COPYING
+storage.googleapis.com/minikube/latest/** # Apache-2.0 | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE
+storage.googleapis.com/minikube/releases/** # Apache-2.0 | https://github.com/kubernetes/minikube/blob/HEAD/LICENSE
+www.cygwin.com/** # GPL-3.0 / LGPL-3.0（各软件包按各自的开源许可） | https://github.com/cygwin/cygwin/blob/HEAD/winsup/COPYING ; https://cygwin.com/licensing.html
+www.python.org/ftp/python/** # PSF-2.0 | https://github.com/python/cpython/blob/HEAD/LICENSE

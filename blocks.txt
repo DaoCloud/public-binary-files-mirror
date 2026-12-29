@@ -1,0 +1,55 @@
+apps.nextcloud.com/** # 未找到 API 数据的许可条款 | https://docs.nextcloud.com/server/stable/developer_manual/app_publishing_maintenance/publishing.html
+codeload.github.com/octocat/Hello-World/** # 无许可证(no license) | https://github.com/octocat/Hello-World
+desktop.docker.com/** # 订阅协议禁止分发 | https://www.docker.com/legal/docker-subscription-service-agreement/
+download.docker.com/linux/**/docker-offload-plugin* # 专有软件，Docker 订阅协议禁止分发 | https://www.docker.com/legal/docker-subscription-service-agreement/
+download.docker.com/linux/**/docker-sbx* # 专有软件，Docker 订阅协议禁止分发 | https://www.docker.com/legal/docker-subscription-service-agreement/
+download.docker.com/linux/**/docker-secrets-engine* # 专有软件，Docker 订阅协议禁止分发 | https://www.docker.com/legal/docker-subscription-service-agreement/
+downloadmirror.intel.com/** # Intel 许可只允许随含 Intel 组件的产品分发（按网卡驱动完整包核实） | https://www.intel.com/content/www/us/en/download/15084/intel-ethernet-adapter-complete-driver-pack.html
+downloads.claude.ai/** # 保留所有权利 | https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md
+downloads.cursor.com/** # 条款未授予再分发权 | https://cursor.com/terms-of-service
+extensions.duckdb.org/**/motherduck.duckdb_extension* # 专有软件，受 MotherDuck 条款约束，未授予再分发权 | https://pypi.org/project/duckdb-extension-motherduck/ ; https://motherduck.com/terms-of-service/
+github.com/AndVM-Dev/AndVM/** # 无许可证(no license) | https://github.com/andvm-dev/andvm
+github.com/Buwrt/githup/** # 无许可证(no license)(仅列出第三方组件许可) | https://github.com/buwrt/githup
+github.com/CharcherGit/pokebonk-app/** # 无许可证(no license);且为宝可梦同人游戏 | https://github.com/charchergit/pokebonk-app
+github.com/HuangZhuoRui/LocationSpoofer/** # 现行版本闭源专有,未经书面许可禁止再分发 | https://raw.githubusercontent.com/huangzhuorui/LocationSpoofer/main/LICENSE
+github.com/Link2theWorld/Mintaria/** # 专有闭源软件,未见再分发授权 | https://github.com/link2theworld/mintaria
+github.com/LunarWerxs/SageThumbs-2k/** # 自定义许可:未经书面许可禁止再分发或为第三方托管 | https://raw.githubusercontent.com/LunarWerxs/SageThumbs-2k/main/.github/LICENSE.md
+github.com/NVIDIA-RTX/Streamline/releases/** # 发布包含 DLSS DLL，NVIDIA SDK 许可禁止作为独立产品分发 | https://github.com/NVIDIA/DLSS/blob/HEAD/LICENSE.txt ; https://github.com/NVIDIA-RTX/Streamline/blob/HEAD/README.md
+github.com/NVIDIA/DLSS/** # NVIDIA SDK许可:禁止将SDK作为独立产品分发 | https://raw.githubusercontent.com/NVIDIA/DLSS/main/LICENSE.txt
+github.com/Rudrabha/Wav2Lip/** # 无LICENSE文件;README限个人/研究/非商业且未授予再分发 | https://github.com/Rudrabha/Wav2Lip
+github.com/STC214/L4D2Fix_DXVK_L4N_/** # 无许可证(no license);发布包还含VC运行库、Everything等第三方件 | https://github.com/stc214/l4d2fix_dxvk_l4n_
+github.com/ShyVortex/dlss-unlocked/releases/download/*/*.exe # 完整发布包含修改过的 NVIDIA DLSS DLL，未获再授权 | https://github.com/ShyVortex/dlss-unlocked/blob/HEAD/README.md
+github.com/ShyVortex/dlss-unlocked/releases/download/*/dlss-unlocked-standalone-* # 完整发布包含修改过的 NVIDIA DLSS DLL，未获再授权 | https://github.com/ShyVortex/dlss-unlocked/blob/HEAD/README.md
+github.com/advanced-lvl-up/Rx470-Vega10-Rx580-gfx803-gfx900-fix-AMD-GPU/** # 无许可证(no license) | https://github.com/advanced-lvl-up/RX470-Vega10-RX580-gfx803-gfx900-fix-AMD-GPU
+github.com/agalwood/Motrix/releases/download/v2.*/*.dmg # macOS 安装包含 Apple 专有字体，未授予再分发权 | https://github.com/agalwood/Motrix/blob/HEAD/THIRD_PARTY_NOTICES.md
+github.com/bubuyier520/yierbubu-releases/** # 无许可证(no license) | https://github.com/bubuyier520/yierbubu-releases
+github.com/chingyim/clack-clack/** # 无许可证(no license) | https://github.com/chingyim/clack-clack
+github.com/dyrnq/dist/** # 无许可证 | https://github.com/dyrnq/dist
+github.com/feiyuaq/mzzj/** # 无许可证;README称软件权利归原作者/官方 | https://github.com/feiyuaq/mzzj
+github.com/feiyuaq/zcfsrf/** # 无许可证;版权归米欧信息科技,所称授权仅针对该仓库 | https://github.com/feiyuaq/zcfsrf
+github.com/google-antigravity/antigravity-cli/** # 无开源许可;受Google服务条款约束,未授予再分发 | https://antigravity.google/terms
+github.com/hezhixin15/DLSS5-Swapper-Chinese/** # 新增部分仅限非商业;安装包使用NVIDIA专有nvngx_dlssnr.dll且未获再授权 | https://raw.githubusercontent.com/hezhixin15/DLSS5-Swapper-Chinese/main/THIRD_PARTY_NOTICES.md
+github.com/jingh12312-rgb/bailong-desktop-pet/** # README声明未指定开源许可,不授予再分发 | https://github.com/jingh12312-rgb/bailong-desktop-pet
+github.com/koderover/zadig/** # Apache-2.0附加条件:商业利用/分发给其他公司须事先许可 | https://raw.githubusercontent.com/koderover/zadig/main/LICENSE
+github.com/linghaoSu/dc-prototype-agent/** # 源码Apache-2.0,但发布的agent镜像tar内装Claude Code、Codex、Cursor CLI、Antigravity CLI等第三方程序(含专有) | https://raw.githubusercontent.com/linghaoSu/dc-prototype-agent/main/deploy/agent-image/Dockerfile
+github.com/obsidianmd/obsidian-releases/** # Obsidian服务条款禁止分发软件 | https://obsidian.md/terms
+github.com/octocat/Hello-World/** # 无许可证(no license) | https://github.com/octocat/Hello-World
+github.com/octocat/Spoon-Knife/** # 无许可证(no license) | https://github.com/octocat/Spoon-Knife
+github.com/phracker/MacOSX-SDKs/** # 无许可证;内容为Apple Xcode SDK | https://github.com/phracker/MacOSX-SDKs
+github.com/sdli1995/dlssg_for_sm86/** # 源码MIT,但发布含原样NVIDIA DLL及衍生内核,未获再授权 | https://github.com/sdli1995/dlssg_for_sm86
+github.com/skuza-oss/vodka-runtimes/** # 无许可证(no license) | https://github.com/skuza-oss/vodka-runtimes
+github.com/skuza-oss/vodka/** # 页面返回HTTP 451(因法律原因不可访问),无法取得许可 | https://github.com/skuza-oss/vodka
+github.com/skyhonghong1/RepoFetch/** # 无许可证(no license) | https://github.com/skyhonghong1/repofetch
+github.com/snow930/SnowMod-X99BIOS/** # MIT 只覆盖修改部分，固件基于主板厂商原厂 BIOS，未见再分发授权 | https://github.com/snow930/SnowMod-X99BIOS
+github.com/trcrsired/windows-msvc-sysroot/** # LICENSE为微软Visual Studio许可条款,仅指定可分发代码可再分发 | https://github.com/trcrsired/windows-msvc-sysroot/blob/main/LICENSE
+github.com/webadderallorg/Recordly/releases/** # 官方安装包需要商业许可，AGPL-3.0 只覆盖源码 | https://github.com/webadderallorg/Recordly/blob/HEAD/README.md
+github.com/wei-la-ya/QQBot/** # 无许可证(no license) | https://github.com/wei-la-ya/qqbot
+github.com/xeKapw/AzurPromilia-AutoPilot/** # 无许可证(no license) | https://github.com/xekapw/azurpromilia-autopilot
+github.com/zzwsec/zzwsec/** # 无许可证 | https://github.com/zzwsec/zzwsec
+grype.anchore.io/** # 未找到漏洞库的许可条款 | https://oss.anchore.com/docs/guides/vulnerability/database/
+mirrors.cloud.tencent.com/install/windows/virtio_64_1.0.9.exe # 未找到该驱动的再分发许可 | https://cloud.tencent.com/document/product/301/1967
+raw.githubusercontent.com/NVIDIA/DLSS/** # NVIDIA SDK许可:禁止将SDK作为独立产品分发 | https://raw.githubusercontent.com/NVIDIA/DLSS/main/LICENSE.txt
+raw.githubusercontent.com/burcinkaplan/cAdvisor/** # 无许可证(no license) | https://github.com/burcinkaplan/cadvisor
+raw.githubusercontent.com/octocat/Hello-World/** # 无许可证(no license) | https://github.com/octocat/Hello-World
+raw.githubusercontent.com/skuza-oss/vodka/** # 页面返回HTTP 451(因法律原因不可访问),无法取得许可 | https://github.com/skuza-oss/vodka
+storage.googleapis.com/antigravity-public/** # Google 服务条款禁止分发 | https://antigravity.google/terms
